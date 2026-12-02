@@ -1,17 +1,15 @@
-# Original Lovable media assets
+# Wedding invitation assets
 
-The ZIP export contains metadata references for these files, but not the actual image/audio binaries. Copy the original media from Lovable into this folder using these exact filenames:
+All image assets used by `index.html` are stored in this folder. Keep these filenames and extensions in sync with the HTML:
 
-- background-music.mp3
-- ektara-logo.png
-- ektara-story.png
-- envelope.png
-- event-01-pujan.jpeg
-- event-02-haldi-mehandi.jpeg
-- event-03-tika-faldaan.jpeg
-- event-04-sangeet.jpeg
-- event-05-wedding.jpeg
-- hashtag-ektara.png
-- hero-invitation.jpeg
+- `ektara-logo.png` — envelope seal
+- `ektara-story.jpeg` — wedding logo story artwork
+- `envelope.png` — opening envelope
+- `hero-invitation.jpeg` — main invitation artwork
+- `event-01-pujan.jpeg` — Pujan event card
+- `event-02-haldi-mehandi.jpeg` — Haldi and Mehandi event card
+- `event-03-tika-faldaan.jpeg` — Tika Faldaan event card
+- `event-04-sangeet.jpeg` — Sangeet event card
+- `event-05-wedding.jpeg` — wedding event card
 
-The HTML already points to these paths. No image has been recreated or substituted.
+The `#एकतारा` cover hashtag is editable HTML text. No music file is currently present, so the page does not display a non-working music control.
