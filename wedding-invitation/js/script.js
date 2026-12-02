@@ -7,23 +7,11 @@ document.querySelectorAll(".floral-drift").forEach((container) => {
 const cover = document.getElementById("invitationCover");
 const page = document.getElementById("invitationPage");
 const openButton = document.getElementById("openInvitation");
-const audio = document.getElementById("backgroundMusic");
-const musicButton = document.getElementById("musicToggle");
 const revealButton = document.getElementById("revealCountdown");
 openButton.addEventListener("click", async () => {
   cover.hidden = true;
   page.hidden = false;
   window.scrollTo({ top: 0, behavior: "instant" });
-  if (weddingData.musicStartsOnOpen) {
-    try { await audio.play(); musicButton.classList.remove("is-muted"); musicButton.setAttribute("aria-label","Pause background music"); }
-    catch { musicButton.classList.add("is-muted"); musicButton.setAttribute("aria-label","Play background music"); }
-  }
-});
-musicButton.addEventListener("click", async () => {
-  if (audio.paused) {
-    try { await audio.play(); musicButton.classList.remove("is-muted"); musicButton.setAttribute("aria-label","Pause background music"); }
-    catch { musicButton.classList.add("is-muted"); }
-  } else { audio.pause(); musicButton.classList.add("is-muted"); musicButton.setAttribute("aria-label","Play background music"); }
 });
 function getCountdownParts(targetDate) {
   const remaining = Math.max(0, targetDate.getTime() - Date.now());
