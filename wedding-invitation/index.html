@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7b2528">
+  <title>Deeksha &amp; Chetan | Wedding Invitation</title>
+  <meta name="description" content="Join Deeksha and Chetan for their wedding celebrations in Burhanpur on 4 July 2026.">
+  <meta property="og:title" content="Deeksha &amp; Chetan | Wedding Invitation">
+  <meta property="og:description" content="A wedding invitation for Deeksha and Chetan, celebrating 4 July 2026.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Edit all invitation wording directly in this HTML file. Image files belong in /assets. -->
+  <main class="wedding-cover" id="invitationCover">
+    <div class="floral-drift floral-drift--cover" aria-hidden="true"></div>
+    <div class="cover-content">
+      <button type="button" class="cover-envelope" id="openInvitation" aria-label="Open invitation">
+        <img src="assets/envelope.png" alt="Wedding invitation envelope">
+        <span class="cover-seal" aria-hidden="true"><img src="assets/ektara-logo.png" alt=""></span>
+      </button>
+      <div class="cover-intro">
+        <img src="assets/hashtag-ektara.png" alt="#एकतारा" class="cover-hashtag">
+        <p class="cover-kicker">You're invited to</p>
+        <h1>Deeksha &amp; Chetan's Wedding</h1>
+        <p class="cover-instruction">Tap the envelope to open your invitation</p>
+      </div>
+    </div>
+  </main>
+
+  <main class="invitation-page" id="invitationPage" hidden>
+    <audio id="backgroundMusic" src="assets/background-music.mp3" loop preload="none"></audio>
+    <img class="invitation-artwork invitation-artwork--main" src="assets/hero-invitation.jpeg" alt="Wedding invitation for Deeksha &amp; Chetan">
+
+    <section class="countdown-zone" aria-label="Save the date">
+      <div class="floral-drift floral-drift--inside" aria-hidden="true"></div>
+      <div class="countdown-content">
+        <p class="countdown-eyebrow">SAVE THE DATE</p>
+        <h2>4th July 2026</h2>
+        <button type="button" class="scratch-card" id="revealCountdown" aria-label="Scratch to reveal countdown">
+          <span class="scratch-label">✦ &nbsp; SCRATCH TO REVEAL &nbsp; ✦</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="events-section" aria-labelledby="events-title">
+      <div class="floral-drift floral-drift--inside" aria-hidden="true"></div>
+      <div class="section-heading section-heading--light">
+        <p class="section-overline">❀</p>
+        <h2 id="events-title">Events Schedule</h2>
+        <p class="section-flourish">❀</p>
+      </div>
+      <div class="event-grid">
+        <figure class="event-card"><img src="assets/event-01-pujan.jpeg" alt="Wedding festivities — 1st July 2026" loading="lazy"></figure>
+        <figure class="event-card"><img src="assets/event-02-haldi-mehandi.jpeg" alt="Haldi, Mehandi &amp; Dinner — 2nd July 2026" loading="lazy"></figure>
+        <figure class="event-card"><img src="assets/event-03-tika-faldaan.jpeg" alt="Tika Faldaan — 3rd July 2026" loading="lazy"></figure>
+        <figure class="event-card"><img src="assets/event-04-sangeet.jpeg" alt="Sangeet Night — 3rd July 2026" loading="lazy"></figure>
+        <figure class="event-card"><img src="assets/event-05-wedding.jpeg" alt="The Wedding — 4th July 2026" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="story-section" aria-label="The story behind the wedding logo">
+      <div class="floral-drift floral-drift--inside" aria-hidden="true"></div>
+      <img class="story-artwork" src="assets/ektara-story.png" alt="The story behind #EkTara — derived from Deeksha and Chetan's names" loading="lazy">
+      <div class="story-caption">
+        <h2>Awaiting Your Noble Presence</h2>
+        <p>Because meeting two souls requires twice the fun — and you!</p>
+      </div>
+    </section>
+
+    <section class="family-section" aria-labelledby="family-title">
+      <div class="floral-drift floral-drift--inside" aria-hidden="true"></div>
+      <div class="section-heading">
+        <p class="section-overline">WITH LOVE</p>
+        <h2 id="family-title">The Families</h2>
+        <p class="section-flourish">❀</p>
+      </div>
+      <div class="family-details">
+        <p class="family-welcome">AWAITING YOUR GRACIOUS PRESENCE</p>
+        <div class="family-rule" aria-hidden="true">❀</div>
+        <h3>Akashodia Family</h3>
+        <p class="contact-label">CONTACT DETAILS:</p>
+        <address>
+          <strong>Vinay Namdev</strong>
+          <a href="tel:+919977728044">+91 9977728044</a>
+          <span>Address: 28 Bhawani Town, Ayodhya Bypass Road, Bhopal</span>
+        </address>
+      </div>
+    </section>
+
+    <section class="venue-section" aria-labelledby="venue-title">
+      <div class="floral-drift floral-drift--inside" aria-hidden="true"></div>
+      <div class="section-heading">
+        <p class="section-overline">VENUE</p>
+        <h2 id="venue-title">Where We Celebrate</h2>
+        <p class="section-flourish">❀</p>
+      </div>
+      <p class="venue-name">Utsav Hotel &amp; Resorts, Burhanpur, Madhya Pradesh</p>
+      <div class="venue-map-wrap">
+        <iframe title="Venue map" src="https://www.google.com/maps?q=Utsav+Hotel+and+Resorts+Burhanpur&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a class="directions-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Utsav+Hotel+and+Resorts+Burhanpur" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Get Directions
+      </a>
+    </section>
+
+    <footer class="wedding-footer">
+      <div class="floral-drift floral-drift--inside" aria-hidden="true"></div>
+      <p class="footer-overline">WITH LOVE</p>
+      <h2>Deeksha &amp; Chetan</h2>
+      <div class="footer-divider" aria-hidden="true">🏵️</div>
+      <p class="footer-date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg> 4th July 2026</p>
+      <p class="footer-family">AKASHODIA FAMILY</p>
+    </footer>
+
+    <button type="button" class="music-toggle" id="musicToggle" aria-label="Pause background music">
+      <svg class="icon-volume-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+      <svg class="icon-volume-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5ZM17 9l5 6m0-6-5 6"/></svg>
+    </button>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
