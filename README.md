@@ -1,5 +1,12 @@
-# Wedding Invitation Project
+# Wedding Invitation
 
-Original Lovable project source archive: [`wedding-invitation-source.zip`](./wedding-invitation-source.zip).
+The converted project is in [wedding-invitation/](./wedding-invitation/).
 
-This archive contains the original React/Vite project as exported from Lovable. The referenced image and audio assets are represented by Lovable asset reference files in this export; the actual media files are not included in the uploaded ZIP.
+This version uses **plain HTML, CSS and JavaScript**—no React, Vite, npm packages or build step.
+
+- Open `wedding-invitation/index.html` to view the invitation.
+- Edit all visible text in the HTML file.
+- Edit the wedding date and music setting in `wedding-invitation/js/script.js`.
+- Add the original images and music to `wedding-invitation/assets/`; see its README for the required filenames.
+
+**Media note:** The Lovable ZIP provided for conversion contained references to the original media, not the actual image/audio files. The original asset filenames and locations are preserved, but those binary files still need to be copied from Lovable.
